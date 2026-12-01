@@ -27,3 +27,19 @@ alternativas.forEach((alternativa) => {
 
     elemento.appendChild(botao);
 });
+
+function mostrarAlternativas(alternativas) {
+    const elemento = document.getElementById("alternativas");
+
+    // Limpa as alternativas anteriores
+    elemento.innerHTML = "";
+
+    // Cria os novos botões
+    alternativas.forEach((alternativa) => {
+        const botao = document.createElement("button");
+
+        botao.textContent = alternativa;
+
+        elemento.appendChild(botao);
+    });
+}
