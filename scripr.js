@@ -52,3 +52,16 @@ function mostrarDica() {
 }
 
 botao.addEventListener("click", mostrarDica);
+
+function mostrarResultado() {
+    const nome = document.getElementById("nome").value;
+
+    const mensagem = document.getElementById("mensagem");
+
+    const acertos = 8;
+
+    mensagem.textContent =
+        `Parabéns, ${nome}! Você acertou ${acertos} perguntas!`;
+
+    document.body.style.backgroundColor = "#d4edda";
+}
