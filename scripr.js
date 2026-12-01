@@ -43,3 +43,12 @@ function mostrarAlternativas(alternativas) {
         elemento.appendChild(botao);
     });
 }
+
+const botao = document.getElementById("botao");
+
+function mostrarDica() {
+    document.getElementById("mensagem").textContent =
+        "Continue tentando! Você está no caminho certo!";
+}
+
+botao.addEventListener("click", mostrarDica);
