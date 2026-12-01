@@ -78,3 +78,22 @@ button {
     border: none;
     cursor: pointer;
 }
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Quando passamos o mouse */
+button:hover {
+    background-color: green;
+}
+
+/* Quando clicamos no botão */
+button:active {
+    background-color: red;
+}
