@@ -10,3 +10,20 @@ console.log("Nome:", usuario.nome);
 console.log("Idade:", usuario.idade);
 console.log("Status:", usuario.status);
 console.log("Aplicativo:", usuario.aplicativo);
+
+const alternativas = [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Python"
+];
+
+const elemento = document.getElementById("alternativas");
+
+alternativas.forEach((alternativa) => {
+    const botao = document.createElement("button");
+
+    botao.textContent = alternativa;
+
+    elemento.appendChild(botao);
+});
